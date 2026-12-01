@@ -1,0 +1,14 @@
+cmake_minimum_required(VERSION 3.28)
+project(aoc LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+add_library(util INTERFACE)
+target_include_directories(util INTERFACE src)
+
+add_executable(day01 src/day01.cpp)
+target_link_libraries(day01 PRIVATE util)
+
+add_executable(day02 src/day02.cpp)
+target_link_libraries(day02 PRIVATE util)
