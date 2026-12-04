@@ -12,3 +12,9 @@ target_link_libraries(day01 PRIVATE util)
 
 add_executable(day02 src/day02.cpp)
 target_link_libraries(day02 PRIVATE util)
+
+add_executable(day03 src/day03.cpp)
+target_link_libraries(day03 PRIVATE util)
+
+add_executable(day04 src/day04.cpp)
+target_link_libraries(day04 PRIVATE util)
