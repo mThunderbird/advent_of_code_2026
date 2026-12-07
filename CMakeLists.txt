@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.28)
 project(aoc LANGUAGES CXX)
 
+find_package(Eigen3 3.3 REQUIRED NO_MODULE)
+
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
@@ -26,4 +28,4 @@ add_executable(day06 src/day06.cpp)
 target_link_libraries(day06 PRIVATE util)
 
 add_executable(day07 src/day07.cpp)
-target_link_libraries(day07 PRIVATE util)
+target_link_libraries(day07 PRIVATE util Eigen3::Eigen)
