@@ -32,3 +32,6 @@ target_link_libraries(day07 PRIVATE util Eigen3::Eigen)
 
 add_executable(day08 src/day08.cpp)
 target_link_libraries(day08 PRIVATE util)
+
+add_executable(day09 src/day09.cpp)
+target_link_libraries(day09 PRIVATE util)
